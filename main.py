@@ -17,7 +17,7 @@ from statsmodels.tsa.arima.model import ARIMA
 from sklearn.metrics import mean_squared_error
 
 # ------------------- Classification -------------------
-file_path = "occupancy1.xlsx"
+file_path = r"C:\SEM 5\predictiveanalytics\project\occupancy1.xlsx"
 df = pd.read_excel(file_path)
 
 # Drop any date/time columns
@@ -100,7 +100,7 @@ plt.tight_layout()
 plt.show()
 
 # ------------------- Clustering -------------------
-file_path = "occupancy1.xlsx"
+file_path = r"C:\SEM 5\predictiveanalytics\project\occupancy1.xlsx"
 
 if not os.path.exists(file_path):
     print(f"File not found: {file_path}")
@@ -205,7 +205,7 @@ else:
     plt.show()
 
 # ------------------- Time Series Forecasting -------------------
-file_path = "occupancy1.xlsx"
+file_path = r"C:\SEM 5\predictiveanalytics\project\occupancy1.xlsx"
 df = pd.read_excel(file_path)
 
 # Parse datetime
@@ -262,7 +262,7 @@ plt.tight_layout()
 plt.show()
 #----sign test-------
 
-df = pd.read_excel("C:\\Users\\Praneeth Ashokkumar\\OneDrive\\Desktop\\PA\\occupancy1.xlsx")
+df = pd.read_excel(r"C:\SEM 5\predictiveanalytics\project\occupancy1.xlsx")
 
 df.columns = [c.strip() for c in df.columns]
 
